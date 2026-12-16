@@ -25,4 +25,4 @@ Open source, local-first, on macOS, Windows and Linux, with Android and iOS (Tes
 - **User Guide:** [English](https://pibot.space/en/guides/) · [中文](https://pibot.space/cn/guides/)
 - **Role Library:** [pibot.space/en/roles](https://pibot.space/en/roles/) · [中文角色库](https://pibot.space/cn/roles/)
 - **Release Notes:** [pibot.space/en/releases](https://pibot.space/en/releases/) · [中文更新说明](https://pibot.space/cn/releases/)
-- **Source Code:** [PiBot](https://github.com/w01fb0ss/PiBot) · [Role Catalog](https://github.com/w01fb0ss/pibot-roles)
+- **Source Code:** [PiBot](https://github.com/pibotspace/PiBot) · [Role Catalog](https://github.com/pibotspace/pibot-roles)
