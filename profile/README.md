@@ -16,6 +16,7 @@ Open source, local-first, on macOS, Windows and Linux, with Android and iOS (Tes
 
 - **Safe by default.** Commands run in a sandbox, every tool call goes through one policy engine, and every file change is listed for review.
 - **Approve from anywhere.** Link your phone over an end-to-end encrypted connection — or connect Telegram, Feishu/Lark, WeCom, DingTalk, Slack, and Discord — to review and approve steps on the go.
+- **Works in your desktop apps.** With your permission, Bots click, type and read in the apps on your computer, in the background where possible. The engine behind it, [PiBot Skydive](https://github.com/pibotspace/pibot-skydive), is open source too.
 - **Bring your coding agents.** Claude Code, Codex, Cursor, OpenCode, Antigravity, and DeepSeek Harness join as Bots next to your own, in direct and group chats, behind the same approvals.
 - **Yours.** Apache-2.0, no telemetry, local models through Ollama or your own API keys.
 
@@ -25,4 +26,12 @@ Open source, local-first, on macOS, Windows and Linux, with Android and iOS (Tes
 - **User Guide:** [English](https://pibot.space/en/guides/) · [中文](https://pibot.space/cn/guides/)
 - **Role Library:** [pibot.space/en/roles](https://pibot.space/en/roles/) · [中文角色库](https://pibot.space/cn/roles/)
 - **Release Notes:** [pibot.space/en/releases](https://pibot.space/en/releases/) · [中文更新说明](https://pibot.space/cn/releases/)
-- **Source Code:** [PiBot](https://github.com/pibotspace/PiBot) · [Role Catalog](https://github.com/pibotspace/pibot-roles)
+
+## Repositories
+
+| Repository | What it is |
+|---|---|
+| [PiBot](https://github.com/pibotspace/PiBot) | The app: desktop, phone, headless runner |
+| [pibot-skydive](https://github.com/pibotspace/pibot-skydive) | Computer-use engine in Rust for macOS, Windows and Linux; usable from Rust, Node.js, Python and other languages |
+| [pibot-roles](https://github.com/pibotspace/pibot-roles) | Official roles and group templates |
+| [pibot-web](https://github.com/pibotspace/pibot-web) | The website, [pibot.space](https://pibot.space) |
